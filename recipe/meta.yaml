@@ -3,7 +3,7 @@
 
 package:
   name: r-cubist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ab2878a86ec633707488a092338ac11b13278192fec54dd4a4a28ceab4f2399b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
